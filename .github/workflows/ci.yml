@@ -136,7 +136,7 @@ jobs:
       - uses: dtolnay/rust-toolchain@b725eda525362e7cf34af9a7243cac1e3f01a7ec # stable
         with:
           toolchain: stable
-      - uses: sigstore/cosign-installer@398d4b0eeef1380460a10c8013a76f728fb906ac # v3.9.1
+      - uses: sigstore/cosign-installer@881c63bd87e38389154debd8331404ce7ca8a3ab # v4.1.4
       # Release tooling is pinned so a new upstream release cannot change what we sign.
       - run: cargo install cargo-auditable@0.7.7 cargo-cyclonedx@0.5.9 --locked
       - run: cargo auditable build --locked --release --bin straton-engine
